@@ -13,3 +13,6 @@
 ### Amarino
 * [Amarino: "Android meets Arduino"](http://www.amarino-toolkit.net)
 * [Amarino: Design and Implementation of a Toolkit for the Rapid Prototyping of Mobile Ubiquitous Computing ](http://www.amarino-toolkit.net/tl_files/thesis/amarino_thesis_kaufmann_2010.pdf). Master Thesis.
+
+### Python
+* [Google API client library for Python](https://developers.google.com/api-client-library/python/)
