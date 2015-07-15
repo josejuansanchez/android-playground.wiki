@@ -9,3 +9,7 @@
 
 ### Google Nearby
 * [Connect With the World Around You Through Nearby APIs](http://googledevelopers.blogspot.com.es/2015/07/connect-with-world-around-you-through.html)
+
+### Amarino
+* [Amarino: "Android meets Arduino"](http://www.amarino-toolkit.net)
+* [Amarino: Design and Implementation of a Toolkit for the Rapid Prototyping of Mobile Ubiquitous Computing ](http://www.amarino-toolkit.net/tl_files/thesis/amarino_thesis_kaufmann_2010.pdf). Master Thesis.
