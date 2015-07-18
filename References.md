@@ -16,3 +16,6 @@
 
 ### Python
 * [Google API client library for Python](https://developers.google.com/api-client-library/python/)
+
+### Gradle Plugin
+* [sdk-manager-plugin](https://github.com/JakeWharton/sdk-manager-plugin). Gradle plugin which downloads and manages your Android SDK. Jake Wharton.
