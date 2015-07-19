@@ -20,5 +20,9 @@
 ### MQTT
 * [MQTT community wiki](https://github.com/mqtt/mqtt.github.io/wiki)
 
+### Related projects
+* [STF](https://openstf.github.io). Control and manage real Smartphone devices from your browser.
+* https://github.com/openstf/stf
+
 ### Gradle Plugin
 * [sdk-manager-plugin](https://github.com/JakeWharton/sdk-manager-plugin). Gradle plugin which downloads and manages your Android SDK. Jake Wharton.
