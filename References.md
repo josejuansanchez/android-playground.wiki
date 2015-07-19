@@ -24,5 +24,8 @@
 * [STF](https://openstf.github.io). Control and manage real Smartphone devices from your browser.
 * https://github.com/openstf/stf
 
+### Messaging pattern
+* [Messaging Patterns in Service-Oriented Architecture](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
+
 ### Gradle Plugin
 * [sdk-manager-plugin](https://github.com/JakeWharton/sdk-manager-plugin). Gradle plugin which downloads and manages your Android SDK. Jake Wharton.
