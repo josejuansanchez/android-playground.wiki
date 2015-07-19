@@ -17,5 +17,8 @@
 ### Python
 * [Google API client library for Python](https://developers.google.com/api-client-library/python/)
 
+### MQTT
+* [MQTT community wiki](https://github.com/mqtt/mqtt.github.io/wiki)
+
 ### Gradle Plugin
 * [sdk-manager-plugin](https://github.com/JakeWharton/sdk-manager-plugin). Gradle plugin which downloads and manages your Android SDK. Jake Wharton.
