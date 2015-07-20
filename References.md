@@ -1,5 +1,7 @@
-### Review
+### Related projects (Review)
 * [unirest](http://unirest.io). Lightweight HTTP Request Client Libraries.
+* [STF](https://openstf.github.io). Control and manage real Smartphone devices from your browser.
+* https://github.com/openstf/stf
 
 ### User Interfaces
 * [User Interfaces for Smart Things](http://www.vs.inf.ethz.ch/publ/papers/mayersi-interfaces-2014.pdf)
@@ -22,10 +24,6 @@
 
 ### MQTT
 * [MQTT community wiki](https://github.com/mqtt/mqtt.github.io/wiki)
-
-### Related projects
-* [STF](https://openstf.github.io). Control and manage real Smartphone devices from your browser.
-* https://github.com/openstf/stf
 
 ### Messaging pattern
 * [Messaging Patterns in Service-Oriented Architecture](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
