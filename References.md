@@ -1,5 +1,6 @@
 ### Related projects (Review)
 * [unirest](http://unirest.io). Lightweight HTTP Request Client Libraries.
+* [aREST](http://arest.io). A RESTful framework for Arduino, the ESP8266 and the Raspberry Pi.
 * [STF](https://openstf.github.io). Control and manage real Smartphone devices from your browser.
 * https://github.com/openstf/stf
 
