@@ -3,6 +3,8 @@
 * [aREST](http://arest.io). A RESTful framework for Arduino, the ESP8266 and the Raspberry Pi.
 * [STF](https://openstf.github.io). Control and manage real Smartphone devices from your browser.
 * https://github.com/openstf/stf
+* [A self-driving vehicle using image recognition on Android](https://blog.arduino.cc/2015/07/15/self-driving-vehicle-on-android/)
+  * [AndroidCar](https://github.com/platisd/AndroidCar). Arduino library to control an Android Autonomous Vehicle.
 
 ### User Interfaces
 * [User Interfaces for Smart Things](http://www.vs.inf.ethz.ch/publ/papers/mayersi-interfaces-2014.pdf)
