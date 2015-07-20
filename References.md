@@ -5,8 +5,7 @@
 * https://github.com/openstf/stf
 * [A self-driving vehicle using image recognition on Android](https://blog.arduino.cc/2015/07/15/self-driving-vehicle-on-android/)
   * [AndroidCar](https://github.com/platisd/AndroidCar). Arduino library to control an Android Autonomous Vehicle.
-* [The Physical Web](https://github.com/google/physical-web). The Physical Web: walk up and use anything 
-http://physical-web.org.
+* [The Physical Web](https://github.com/google/physical-web). Walk up and use anything.
 * http://physical-web.org
 
 ### User Interfaces
