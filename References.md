@@ -39,3 +39,18 @@
 
 ### Gradle Plugin
 * [sdk-manager-plugin](https://github.com/JakeWharton/sdk-manager-plugin). Gradle plugin which downloads and manages your Android SDK. Jake Wharton.
+
+### Libraries used in the project
+* https://github.com/wasabeef/picasso-transformations
+* https://github.com/PhilJay/MPAndroidChart
+* https://github.com/PaoloRotolo/AppIntro
+* https://github.com/greenrobot/EventBus/blob/master/HOWTO.md
+* https://bitbucket.org/littlerobots/beanlib
+* Timber
+* Butterknife
+* Robospice + Retrofit
+* Dagger2
+* https://github.com/excilys/androidannotations
+* ExoPlayer
+* https://github.com/brianwernick/ExoMedia
+* https://github.com/koush/ion
