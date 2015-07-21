@@ -34,5 +34,8 @@
 ### Messaging pattern
 * [Messaging Patterns in Service-Oriented Architecture](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
 
+### node
+* [Express](http://expressjs.com). Fast, unopinionated, minimalist web framework for Node.js.
+
 ### Gradle Plugin
 * [sdk-manager-plugin](https://github.com/JakeWharton/sdk-manager-plugin). Gradle plugin which downloads and manages your Android SDK. Jake Wharton.
