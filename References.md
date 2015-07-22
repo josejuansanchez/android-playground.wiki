@@ -54,3 +54,4 @@
 * ExoPlayer
 * https://github.com/brianwernick/ExoMedia
 * https://github.com/koush/ion
+* https://github.com/mik3y/usb-serial-for-android
