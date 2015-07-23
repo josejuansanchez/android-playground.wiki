@@ -20,6 +20,8 @@
 
 ### Google Nearby
 * [Connect With the World Around You Through Nearby APIs](http://googledevelopers.blogspot.com.es/2015/07/connect-with-world-around-you-through.html)
+* https://developers.google.com/nearby/
+* https://developers.google.com/nearby/connections/overview
 
 ### Amarino
 * [Amarino: "Android meets Arduino"](http://www.amarino-toolkit.net)
