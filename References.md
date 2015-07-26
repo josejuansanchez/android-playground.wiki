@@ -60,3 +60,7 @@
 * https://github.com/brianwernick/ExoMedia
 * https://github.com/koush/ion
 * https://github.com/mik3y/usb-serial-for-android
+
+### Libraries I would like to use
+* https://github.com/johncarl81/parceler
+* http://parceler.org
