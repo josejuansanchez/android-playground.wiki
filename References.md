@@ -46,6 +46,7 @@
 * [sdk-manager-plugin](https://github.com/JakeWharton/sdk-manager-plugin). Gradle plugin which downloads and manages your Android SDK. Jake Wharton.
 
 ### Libraries used in this project
+#### Android
 * https://github.com/wasabeef/picasso-transformations
 * https://github.com/PhilJay/MPAndroidChart
 * https://github.com/PaoloRotolo/AppIntro
@@ -60,6 +61,10 @@
 * https://github.com/brianwernick/ExoMedia
 * https://github.com/koush/ion
 * https://github.com/mik3y/usb-serial-for-android
+
+#### Arduino
+* https://github.com/bblanchon/ArduinoJson/wiki
+* https://github.com/bblanchon/ArduinoJson
 
 ### Libraries I would like to use
 * https://github.com/johncarl81/parceler
