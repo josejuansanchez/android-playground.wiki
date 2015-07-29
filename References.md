@@ -61,6 +61,7 @@
 * https://github.com/brianwernick/ExoMedia
 * https://github.com/koush/ion
 * https://github.com/mik3y/usb-serial-for-android
+* https://github.com/ksksue/PhysicaloidLibrary
 
 #### Arduino
 * https://github.com/bblanchon/ArduinoJson/wiki
