@@ -8,6 +8,7 @@
 * [The Physical Web](https://github.com/google/physical-web). Walk up and use anything.
 * http://physical-web.org
 * https://github.com/google/eddystone
+* https://ifttt.com
 
 ### User Interfaces
 * [User Interfaces for Smart Things](http://www.vs.inf.ethz.ch/publ/papers/mayersi-interfaces-2014.pdf)
