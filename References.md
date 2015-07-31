@@ -71,3 +71,4 @@
 ### Libraries I would like to use
 * https://github.com/johncarl81/parceler
 * http://parceler.org
+* [Android Network Intents (ANI)](https://github.com/pocmo/Android-Network-Intents) is a library to send Android Intent objects to listening apps/devices via multicast (UDP).
