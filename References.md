@@ -33,6 +33,8 @@
 
 ### MQTT
 * [MQTT community wiki](https://github.com/mqtt/mqtt.github.io/wiki)
+* http://test.mosquitto.org
+* https://github.com/mqttjs/MQTT.js
 
 ### Messaging pattern
 * [Messaging Patterns in Service-Oriented Architecture](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
