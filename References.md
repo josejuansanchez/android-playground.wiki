@@ -34,6 +34,7 @@
 ### MQTT
 * [MQTT community wiki](https://github.com/mqtt/mqtt.github.io/wiki)
 * [Sw related with MQTT](https://github.com/mqtt/mqtt.github.io/wiki/software?id=software)
+* [MQTT web client](http://mqtt-helper.mybluemix.net/). A simple MQTT client for test, debug, and monitoring.
 * http://test.mosquitto.org
 * https://github.com/mqttjs/MQTT.js
 * [moquette](https://github.com/andsel/moquette). Java MQTT lightweight broker http://andsel.github.io/moquette/
