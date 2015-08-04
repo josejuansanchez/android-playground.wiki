@@ -39,6 +39,7 @@
 * https://github.com/mqttjs/MQTT.js
 * [moquette](https://github.com/andsel/moquette). Java MQTT lightweight broker http://andsel.github.io/moquette/
 * [Fork of Moquette for Android](https://github.com/interaktionsbyran/moquette). Small MQTT broker for Android.
+* [MQTT: An Open Source Push Messaging Alternative](https://developer.motorolasolutions.com/docs/DOC-2315)
 
 ### Messaging pattern
 * [Messaging Patterns in Service-Oriented Architecture](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
