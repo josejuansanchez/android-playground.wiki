@@ -35,6 +35,7 @@
 * [MQTT community wiki](https://github.com/mqtt/mqtt.github.io/wiki)
 * http://test.mosquitto.org
 * https://github.com/mqttjs/MQTT.js
+* [moquette](https://github.com/andsel/moquette). Java MQTT lightweight broker http://andsel.github.io/moquette/
 
 ### Messaging pattern
 * [Messaging Patterns in Service-Oriented Architecture](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
