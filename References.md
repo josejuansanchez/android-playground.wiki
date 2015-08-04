@@ -41,6 +41,11 @@
 * [Fork of Moquette for Android](https://github.com/interaktionsbyran/moquette). Small MQTT broker for Android.
 * [MQTT: An Open Source Push Messaging Alternative](https://developer.motorolasolutions.com/docs/DOC-2315)
 
+### Mosquitto
+C, small standalone binary, fast, standards compliant/complete, MQTT only.
+* Ubuntu: sudo apt-get install mosquitto
+* OS X: brew install mosquitto
+
 ### Messaging pattern
 * [Messaging Patterns in Service-Oriented Architecture](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
 
