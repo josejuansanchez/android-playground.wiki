@@ -40,6 +40,7 @@
 * [moquette](https://github.com/andsel/moquette). Java MQTT lightweight broker http://andsel.github.io/moquette/
 * [Fork of Moquette for Android](https://github.com/interaktionsbyran/moquette). Small MQTT broker for Android.
 * [MQTT: An Open Source Push Messaging Alternative](https://developer.motorolasolutions.com/docs/DOC-2315)
+* [Talk: Internet all the things](http://cdn.oreillystatic.com/en/assets/1/event/115/Internet%20ALL%20the%20Things%20-%20a%20walking%20tour%20of%20MQTT%20Presentation.pdf)
 
 ### Mosquitto
 C, small standalone binary, fast, standards compliant/complete, MQTT only.
