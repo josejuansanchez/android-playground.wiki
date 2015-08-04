@@ -43,8 +43,8 @@
 
 ### Mosquitto
 C, small standalone binary, fast, standards compliant/complete, MQTT only.
-* Ubuntu: sudo apt-get install mosquitto
-* OS X: brew install mosquitto
+* Ubuntu: `sudo apt-get install mosquitto`
+* OS X: `brew install mosquitto`
 
 ### Messaging pattern
 * [Messaging Patterns in Service-Oriented Architecture](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
