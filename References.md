@@ -87,3 +87,6 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 * http://parceler.org
 * [Android Network Intents (ANI)](https://github.com/pocmo/Android-Network-Intents) is a library to send Android Intent objects to listening apps/devices via multicast (UDP).
 * [udpmulticast](https://github.com/elegos/udpmulticast). Android UDP multicast text messenger library.
+
+### Node-Red
+* http://nodered.org. A visual tool for wiring the Internet of Things.
