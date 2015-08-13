@@ -95,6 +95,7 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 ### Processing
 * https://github.com/processing/processing-android/wiki
 * https://github.com/Calsign/APDE
+* https://github.com/T1st3/An-editor-for-Processing-Android
 
 ### IoT
 * https://github.com/ibm-messaging/iot-visualization
