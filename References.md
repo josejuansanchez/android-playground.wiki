@@ -66,6 +66,7 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 ### Flow-based programming
 * https://en.wikipedia.org/wiki/Flow-based_programming
 * http://noflojs.org
+* http://www.jpaulmorrison.com/fbp/
 
 ### node
 * [Express](http://expressjs.com). Fast, unopinionated, minimalist web framework for Node.js.
