@@ -53,13 +53,17 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 ### Messaging pattern
 * [Messaging Patterns in Service-Oriented Architecture](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
 
-### JSON Message Protocol
+### Message Protocol
 * http://msgpack.org
 * https://github.com/json-amp/json-amp.github.com/wiki/Intro-to-JAMP.
   JAMP supports four types of messages:
   - Unidirectional message (send).
   - Bidirectional request for a response (query, reply, error-query).
   - General error in response to any message (error).
+* https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol
+
+### Flow-based programming
+* https://en.wikipedia.org/wiki/Flow-based_programming
 
 ### node
 * [Express](http://expressjs.com). Fast, unopinionated, minimalist web framework for Node.js.
