@@ -10,6 +10,7 @@
 * https://github.com/google/eddystone
 * https://ifttt.com
 * https://www.androidexperiments.com
+* http://msgpack.org
 
 ### User Interfaces
 * [User Interfaces for Smart Things](http://www.vs.inf.ethz.ch/publ/papers/mayersi-interfaces-2014.pdf)
