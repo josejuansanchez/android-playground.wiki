@@ -61,6 +61,7 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
   - Bidirectional request for a response (query, reply, error-query).
   - General error in response to any message (error).
 * https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol
+* https://en.wikipedia.org/wiki/Message-oriented_middleware
 
 ### Flow-based programming
 * https://en.wikipedia.org/wiki/Flow-based_programming
