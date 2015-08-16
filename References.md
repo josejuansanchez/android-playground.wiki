@@ -69,6 +69,7 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 * http://www.jpaulmorrison.com/fbp/
 * [Flow-based programming](http://ersaconf.org/ersa-adn/papers/adn003.pdf). Paper.
 * https://github.com/flowbased
+* http://bergie.iki.fi/blog/inspiration-for-fbp-ui/
 
 ### node
 * [Express](http://expressjs.com). Fast, unopinionated, minimalist web framework for Node.js.
