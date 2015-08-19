@@ -10,6 +10,7 @@
 * https://github.com/google/eddystone
 * https://ifttt.com
 * https://www.androidexperiments.com
+* https://www.chromeexperiments.com
 * http://kivy.org/#gallery
 
 
