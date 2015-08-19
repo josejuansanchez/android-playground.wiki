@@ -121,3 +121,6 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 ### IoT
 * https://github.com/ibm-messaging/iot-visualization
 * https://github.com/ibm-messaging
+
+### Canvas / HTML5
+* https://developer.mozilla.org/es/docs/Web/Guide/HTML/Canvas_tutorial
