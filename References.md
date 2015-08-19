@@ -126,3 +126,4 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 * https://developer.mozilla.org/es/docs/Web/Guide/HTML/Canvas_tutorial
 * http://www.html5canvastutorials.com
 * http://codepen.io/search?q=canvas
+* http://paperjs.org/showcase/
