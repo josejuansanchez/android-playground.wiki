@@ -10,6 +10,7 @@
 * https://github.com/google/eddystone
 * https://ifttt.com
 * https://www.androidexperiments.com
+* http://kivy.org/#gallery
 
 
 ### User Interfaces
