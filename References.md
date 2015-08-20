@@ -129,3 +129,4 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 * http://codepen.io/search?q=canvas
 * http://paperjs.org/showcase/
 * https://github.com/raphamorim/awesome-canvas/
+* [Canvas only: Creative Coding in HTLM5](http://es.slideshare.net/JAMESSTONEco/canvas-only-html5-dev-confrence-james-stone-html5-devconf-final-deck)
