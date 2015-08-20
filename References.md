@@ -128,3 +128,4 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 * http://www.html5canvastutorials.com
 * http://codepen.io/search?q=canvas
 * http://paperjs.org/showcase/
+* https://github.com/raphamorim/awesome-canvas/
