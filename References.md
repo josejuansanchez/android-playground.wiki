@@ -66,6 +66,7 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
   - General error in response to any message (error).
 * https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol
 * https://en.wikipedia.org/wiki/Message-oriented_middleware
+* [All about messagging protocols](http://www.eejournal.com/archives/articles/20150420-protocols/)
 
 ### Flow-based programming
 * https://en.wikipedia.org/wiki/Flow-based_programming
