@@ -54,7 +54,8 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 * OS X: `brew install mosquitto`
 
 ### Messaging pattern
-* [Messaging Patterns in Service-Oriented Architecture](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
+* [Messaging Patterns in Service-Oriented Architecture. Part 1](https://msdn.microsoft.com/en-us/library/aa480027.aspx)
+* [Messaging Patterns in Service-Oriented Architecture. Part 2](https://msdn.microsoft.com/en-us/library/aa480061.aspx)
 
 ### Message Protocol
 * http://msgpack.org
