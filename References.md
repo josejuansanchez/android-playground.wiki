@@ -12,6 +12,7 @@
 * https://www.androidexperiments.com
 * https://www.chromeexperiments.com
 * http://kivy.org/#gallery
+* http://www.vysor.io
 
 
 ### User Interfaces
@@ -131,3 +132,6 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 * https://github.com/raphamorim/awesome-canvas/
 * [Canvas only: Creative Coding in HTLM5](http://es.slideshare.net/JAMESSTONEco/canvas-only-html5-dev-confrence-james-stone-html5-devconf-final-deck)
 * [Case Study: Building Racer](http://www.html5rocks.com/en/tutorials/casestudies/racer/)
+
+### HTML5 Templates
+* http://html5up.net
