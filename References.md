@@ -69,6 +69,9 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 * https://en.wikipedia.org/wiki/Message-oriented_middleware
 * [All about messagging protocols](http://www.eejournal.com/archives/articles/20150420-protocols/)
 
+### Message Passing
+* https://en.wikipedia.org/wiki/Message_passing
+
 ### Flow-based programming
 * https://en.wikipedia.org/wiki/Flow-based_programming
 * http://noflojs.org
