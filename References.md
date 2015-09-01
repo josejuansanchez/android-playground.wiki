@@ -119,6 +119,7 @@ C, small standalone binary, fast, standards compliant/complete, MQTT only.
 * [udpmulticast](https://github.com/elegos/udpmulticast). Android UDP multicast text messenger library.
 * https://github.com/arduinoverkstad/mvd
 * https://github.com/jrejaud/WearSocket
+* https://github.com/NathanielWaggoner/AndroidAudioExamples 
 
 ### Node-Red
 * http://nodered.org. A visual tool for wiring the Internet of Things.
